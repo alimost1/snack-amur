@@ -3,10 +3,9 @@ FROM nginx:alpine
 # Copy static assets to nginx html directory
 COPY . /usr/share/nginx/html
 
-# Copy custom nginx config if necessary, but default is usually fine for basic static apps
-# If you want to handle SPA routing, you'd need a custom config:
-# COPY nginx.conf /etc/nginx/conf.d/default.conf
+# Copy custom nginx config to listen on port 3000
+COPY nginx.conf /etc/nginx/conf.d/default.conf
 
-EXPOSE 80
+EXPOSE 3000
 
 CMD ["nginx", "-g", "daemon off;"]
