@@ -1,0 +1,23 @@
+function C0(i,r){for(var o=0;o<r.length;o++){const c=r[o];if(typeof c!="string"&&!Array.isArray(c)){for(const f in c)if(f!=="default"&&!(f in i)){const d=Object.getOwnPropertyDescriptor(c,f);d&&Object.defineProperty(i,f,d.get?d:{enumerable:!0,get:()=>c[f]})}}}return Object.freeze(Object.defineProperty(i,Symbol.toStringTag,{value:"Module"}))}(function(){const r=document.createElement("link").relList;if(r&&r.supports&&r.supports("modulepreload"))return;for(const f of document.querySelectorAll('lin
+---
+":"src/components/ui/badge.tsx:38:5","data-slot":"badge",className:Ht(Fb({variant:r}),i),...c})}function $b(i,r=globalThis?.document){const o=At(i);g.useEffect(()=>{const c=f=>{f.key==="Escape"&&o(f)};return r.addEventListener("keydown",c,{capture:!0}),()=>r.removeEventListener("keydown",c,{capture:!0})},[o,r])}var Pb="DismissableLayer",_o="dismissableLayer.update",Ib="dismissableLayer.pointerDownOutside",e1="dismissableLayer.focusOutside",mh,fp=g.createContext({layers:new Set,layersWithOutsideP
+---
+":"src/App.tsx:49:13",className:"w-5 h-5 text-orange-400"}),"Mon Panier"]}),y.jsx("button",{onClick:()=>p(!1),className:"px-3 py-1 bg-gray-800 text-sm hover:bg-gray-700 text-white rounded cursor-pointer border border-gray-600",children:"Retour"})]})}),y.jsx("div",{"
+---
+":"src/App.tsx:75:25",variant:"ghost",size:"sm",onClick:()=>r(h.id),className:"text-red-400 hover:text-red-300 hover:bg-red-500/10",children:y.jsx(nh,{"
+---
+":"src/App.tsx:87:27",variant:"outline",size:"sm",onClick:()=>o(h.id,h.quantity-1),className:"h-8 w-8 p-0 border-gray-700 text-gray-400",children:y.jsx(J0,{"
+---
+":"src/App.tsx:96:27",variant:"outline",size:"sm",onClick:()=>o(h.id,h.quantity+1),className:"h-8 w-8 p-0 border-gray-700 text-gray-400",children:y.jsx(Oh,{"
+---
+":"src/App.tsx:121:19",onClick:b,className:"w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white py-6 rounded-xl flex items-center justify-center gap-2",children:[y.jsx(P0,{"
+---
+":"src/App.tsx:129:19",variant:"outline",onClick:d,className:"w-full border-gray-700 text-gray-400 hover:bg-gray-800",children:[y.jsx(nh,{"
+---
+":"src/App.tsx:193:15",onClick:c,className:"bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white px-8 py-6 text-lg rounded-full shadow-lg shadow-green-500/25 transition-all hover:scale-105 flex items-center gap-3",children:[y.jsx(lh,{"
+---
+":"src/App.tsx:200:15",onClick:f,variant:"outline",className:"border-orange-500/50 text-orange-400 hover:bg-orange-500/10 px-8 py-6 text-lg rounded-full transition-all hover:scale-105 flex items-center gap-3",children:[y.jsx(ho,{"
+---
+":"src/App.tsx:319:27",size:"sm",onClick:()=>o({name:v.name,price:v.price,category:d.name}),className:"bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white h-9 w-9 p-0 rounded-full",children:y.jsx(Oh,{"
+---
+":"src/App.tsx:341:9",onClick:c,className:"w-14 h-14 rounded-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 shadow-lg shadow-green-500/30 transition-all hover:scale-110 flex items-center justify-center",children:y.jsx(lh,{"
